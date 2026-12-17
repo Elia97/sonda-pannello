@@ -13,6 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Il titolo della hero non è vuoto
-        run: grep -Eq '^title: .+' src/content/homepage/hero.yml
+        run: "grep -Eq '^title: .+' src/content/homepage/hero.yml"
       - name: Una corsa lunga quanto una CI vera, per vedere l'unione automatica in attesa
         run: sleep 45
